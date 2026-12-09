@@ -66,6 +66,7 @@ Affinities are left-censored at the assay detection floor of 6.0 in units of \-l
 | `[Supplement] Site Frequency By Affinity` | Figure S9 |
 | `[Supplement] Site Statistics` | Effect sizes and significance behind Figures 1B and S1 |
 | `[Supplement] VRC07 Violins` | Figures 6B, S13 |
+| `[Supplement] Sequence-Aware Mutation Rates` | Figures S27 |
 
 &nbsp;
 
